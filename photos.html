@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Trail Photos - Prairie & Pines Trail Guides</title>
+    <meta name="description" content="Browse scenic trail photography and field notes from Iowa City, Lake Macbride State Park, Hickory Hill Park, and local dog-friendly preserves.">
     <style>
         :root {
             --primary: #2d5a27;
@@ -57,7 +58,8 @@
             background-color: var(--secondary);
             padding: 10px;
             text-align: center;
-            sticky: top;
+            position: sticky;
+            top: 0;
         }
 
         nav a {
@@ -115,6 +117,33 @@
         .photo-card p {
             font-size: 0.9rem;
             color: #555;
+            margin-bottom: 8px;
+        }
+
+        .photo-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .tips-box {
+            background-color: var(--white);
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 25px;
+            border: 1px solid #e0e0e0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .tips-box h3 {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .tips-box p {
+            margin-bottom: 10px;
+        }
+
+        .tips-box p:last-child {
+            margin-bottom: 0;
         }
 
         footer {
@@ -159,38 +188,50 @@
 
     <div class="container">
         <h2>Eastern Iowa Trail Gallery</h2>
-        <p style="margin-top: 5px;">Take a look at scenic photos captured by our field guides across Iowa City and surrounding nature preserves.</p>
+        <p style="margin-top: 5px;">Take a look at scenic photos and field notes captured by our trail guides across Iowa City, Solon, and surrounding Eastern Iowa nature preserves throughout the changing seasons.</p>
 
         <div class="gallery-grid">
             <div class="photo-card">
-            <img src="river.jpg" alt="Iowa River Walk in Iowa City">              <div class="caption">
+                <img src="river.jpg" alt="Paved walking path winding beside the calm Iowa River with green trees and pedestrian bridges on the University of Iowa campus">
+                <div class="caption">
                     <h3>Iowa River Corridor Trail</h3>
-                    <p>The paved trail along the Iowa River on the University of Iowa campus.</p>
+                    <p>The paved trail along the Iowa River on the University of Iowa campus offers open water views, historic pedestrian bridges, and easy access from downtown Iowa City.</p>
+                    <p>Early mornings provide calm reflections on the water and quiet paths before campus foot traffic picks up.</p>
                 </div>
             </div>
 
             <div class="photo-card">
-            <img src="lake.jpg" alt="Lake Macbride State Park">              <div class="caption">
+                <img src="lake.jpg" alt="Sunlit shoreline trail overlooking blue water and wooded coves at Lake Macbride State Park near Solon, Iowa">
+                <div class="caption">
                     <h3>Lake Macbride Shoreline</h3>
-                    <p>Scenic summer lake views along the shoreline hiking footpaths near Solon.</p>
+                    <p>Scenic summer lake views along the shoreline hiking footpaths near Solon showcase oak-lined coves, limestone outcroppings, and miles of peaceful waterfront terrain.</p>
+                    <p>Late afternoon sunlight illuminates the eastern bluffs, making the Beach Loop and Osprey Trail especially picturesque.</p>
                 </div>
             </div>
 
             <div class="photo-card">
-                <img src="hickory-hill.jpg" alt="Mist filtering through dense evergreen trees along a shaded dirt trail in Hickory Hill Park" style="width:100%; height:200px; object-fit:cover; border-radius:6px 6px 0 0;">
+                <img src="hickory-hill.jpg" alt="Mist filtering through dense evergreen trees along a shaded dirt trail in Hickory Hill Park">
                 <div class="caption">
                     <h3>Hickory Hill Park Woodlands</h3>
-                    <p>Shaded dirt trails winding through timber and creeks in northeast Iowa City.</p>
+                    <p>Shaded dirt trails winding through dense timber, evergreens, and creek valleys in northeast Iowa City create a quiet woodland atmosphere just minutes from downtown.</p>
+                    <p>Morning mist and dappled sunlight filter through the tall canopy after spring and autumn rainfall.</p>
                 </div>
             </div>
 
             <div class="photo-card">
-                <img src="your-dog-photo.jpg" alt="Close-up of a happy dog enjoying an outdoor walking path at a local Iowa City park" style="width:100%; height:200px; object-fit:cover; border-radius:6px 6px 0 0;">
+                <img src="your-dog-photo.jpg" alt="Close-up of a happy dog enjoying an outdoor walking path at a local Iowa City park">
                 <div class="caption">
                     <h3>Dog-Friendly Parks</h3>
-                    <p>Hiker enjoying an afternoon walk along local shaded nature preserves.</p>
+                    <p>Local walkers and their four-legged companions enjoy miles of grassy off-leash enclosures and shaded leashed nature trails across Johnson County.</p>
+                    <p>Wide park paths and scenic prairie overlooks make every outing engaging for both pets and owners.</p>
                 </div>
             </div>
+        </div>
+
+        <div class="tips-box">
+            <h3>📷 Trail Photography & Seasonal Light Notes</h3>
+            <p><strong>Golden Hour Along the Water:</strong> For the clearest reflections along the Iowa River Corridor Trail and Lake Macbride, plan your walk within an hour after sunrise or just before sunset when winds are calmest.</p>
+            <p><strong>Best Seasonal Landscapes:</strong> Spring brings blooming woodland wildflowers along Hickory Hill Park's ravines, while mid-October delivers peak gold and crimson foliage across Eastern Iowa's hardwood ridges and prairie trails.</p>
         </div>
     </div>
 
